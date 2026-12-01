@@ -1,0 +1,2 @@
+# El servidor usa solo la biblioteca estandar de Python.
+# sense_hat se instala desde el sistema de Raspberry Pi OS (no por pip).

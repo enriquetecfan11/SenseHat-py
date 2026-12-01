@@ -1,0 +1,17 @@
+# Entorno virtual de Python
+venv/
+.venv/
+
+# Bytecode / caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Basura del sistema / editores
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# Archivo temporal vacío
+req_utf8.txt
